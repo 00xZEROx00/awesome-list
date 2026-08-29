@@ -163,6 +163,7 @@ A curated list of awesome tools, frameworks, utilities, and resources spanning a
 
 ### Testing Tools
 
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Authors and runs natural-language regression tests for web and mobile applications with reviewable run evidence.
 - **[mailpit](https://github.com/axllent/mailpit)** - An email and SMTP testing tool with API for developers.
 
 ---
